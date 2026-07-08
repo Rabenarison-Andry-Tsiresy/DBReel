@@ -1,1 +1,1 @@
-<link rel="stylesheet" href="../design/theme-minimal/style.css">
+<link rel="stylesheet" href="../design/theme-corporate/style.css">
